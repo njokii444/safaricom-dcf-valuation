@@ -18,12 +18,12 @@ The model estimates the intrinsic value of Safaricom by projecting future free c
 4. Derive enterprise and equity value
 5. Compute intrinsic price per share
 
-##Output
+## Output
 - Enterprise Value
 - Equity Value
 - Intrinsic Value Per Share
 
-##Tools Used
+## Tools Used
 - Python
 - NumPy
 - Matplotlib
