@@ -30,6 +30,7 @@ The model estimates the intrinsic value of Safaricom by projecting future free c
 
 ## Why This Project
 This project demonstrates my ability to apply financial modeling concepts using Python and evaluate investment opportunities.
-
-## 👤 Author
+## Author
 Brigette Njoki Mwaura
+
+
